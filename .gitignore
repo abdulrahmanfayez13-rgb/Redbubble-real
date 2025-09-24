@@ -1,0 +1,7 @@
+.env
+logs/
+generated/
+selenium_profile/
+generated/*
+.venv/*
+logs/*
